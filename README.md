@@ -2,6 +2,8 @@
 
 # MemHeaven
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nazar256-memheaven-d34b48fd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nazar256-memheaven-d34b48fd)
+
 **MemHeaven is a self-hosted remote MCP memory server for ChatGPT and other cloud AI agents.**
 
 It gives hosted AI clients searchable long-term memory you own, deployed on Cloudflare. MemHeaven is inspired by [MemPalace](https://github.com/MemPalace/mempalace)'s long-term-memory model while using a remote deployment shape for hosted clients.
